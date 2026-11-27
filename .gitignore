@@ -1,0 +1,5 @@
+out/
+lib/
+.DS_Store
+# assignment brief is not ours to publish
+*.pdf
